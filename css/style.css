@@ -748,6 +748,7 @@ a:focus {
     margin-bottom: 30px;
     display: flex;
     align-items: center;
+    padding: 18px 22px; /* add breathing room so hover fill doesn't crowd text */
     box-shadow: inset 0 0 0 0 transparent;
     transition: ease-out 0.5s;
 }
@@ -782,6 +783,7 @@ a:focus {
     position: relative;
     width: calc(100% - 120px);
     padding: 0 30px;
+    box-sizing: border-box;
 }
 
 .service .service-text h3 {
